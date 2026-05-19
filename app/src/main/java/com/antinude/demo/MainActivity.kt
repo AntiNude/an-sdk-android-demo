@@ -22,7 +22,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.an.sdk.ANClient
 import com.an.sdk.ANException
-import com.an.sdk.Detection
 import com.an.sdk.ScanResult
 import kotlinx.coroutines.launch
 
